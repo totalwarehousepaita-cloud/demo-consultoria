@@ -1,0 +1,1474 @@
+[
+  {
+    "id": 1,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Estructura organizacional",
+    "n_punto": 1,
+    "punto": "Organigrama formal y actualizado",
+    "pregunta": "Existe documento de organigrama vigente"
+  },
+  {
+    "id": 2,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Estructura organizacional",
+    "n_punto": 1,
+    "punto": "Organigrama formal y actualizado",
+    "pregunta": "Roles y responsabilidades definidos por escrito"
+  },
+  {
+    "id": 3,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Estructura organizacional",
+    "n_punto": 1,
+    "punto": "Organigrama formal y actualizado",
+    "pregunta": "Cada puesto tiene un titular claramente asignado"
+  },
+  {
+    "id": 4,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Estructura organizacional",
+    "n_punto": 1,
+    "punto": "Organigrama formal y actualizado",
+    "pregunta": "No hay duplicidad de funciones entre cargos"
+  },
+  {
+    "id": 5,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Estructura organizacional",
+    "n_punto": 2,
+    "punto": "Delegación de autoridad",
+    "pregunta": "Existen niveles de aprobación definidos sin el gerente"
+  },
+  {
+    "id": 6,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Estructura organizacional",
+    "n_punto": 2,
+    "punto": "Delegación de autoridad",
+    "pregunta": "El gerente puede ausentarse sin frenar la operación"
+  },
+  {
+    "id": 7,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Estructura organizacional",
+    "n_punto": 2,
+    "punto": "Delegación de autoridad",
+    "pregunta": "Hay supervisores o jefes con autonomía real para decidir"
+  },
+  {
+    "id": 8,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Estructura organizacional",
+    "n_punto": 2,
+    "punto": "Delegación de autoridad",
+    "pregunta": "Existe un encargado formal ante ausencia del gerente"
+  },
+  {
+    "id": 9,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Estructura organizacional",
+    "n_punto": 3,
+    "punto": "Manual de funciones y reglamento interno",
+    "pregunta": "Manual de funciones documentado y entregado al personal - SOP"
+  },
+  {
+    "id": 10,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Estructura organizacional",
+    "n_punto": 3,
+    "punto": "Manual de funciones y reglamento interno",
+    "pregunta": "Reglamento interno aprobado y firmado por colaboradores"
+  },
+  {
+    "id": 11,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Estructura organizacional",
+    "n_punto": 3,
+    "punto": "Manual de funciones y reglamento interno",
+    "pregunta": "Se actualiza cuando cambia la estructura"
+  },
+  {
+    "id": 12,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Estructura organizacional",
+    "n_punto": 3,
+    "punto": "Manual de funciones y reglamento interno",
+    "pregunta": "El personal conoce sus funciones y a quién reporta"
+  },
+  {
+    "id": 13,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Procesos y control",
+    "n_punto": 4,
+    "punto": "Documentación de procesos clave",
+    "pregunta": "Procesos no dependen exclusivamente de personas clave"
+  },
+  {
+    "id": 14,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Procesos y control",
+    "n_punto": 4,
+    "punto": "Documentación de procesos clave",
+    "pregunta": "Hay flujos de trabajo definidos para cada proceso"
+  },
+  {
+    "id": 15,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Procesos y control",
+    "n_punto": 4,
+    "punto": "Documentación de procesos clave",
+    "pregunta": "Existe trazabilidad de quién hace qué y cuándo"
+  },
+  {
+    "id": 16,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Procesos y control",
+    "n_punto": 4,
+    "punto": "Documentación de procesos clave",
+    "pregunta": "Procesos operativos descritos en procedimientos escritos"
+  },
+  {
+    "id": 17,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Procesos y control",
+    "n_punto": 5,
+    "punto": "Indicadores de gestión (KPIs)",
+    "pregunta": "Se miden KPis operativos de forma regular (semanal/mensual)"
+  },
+  {
+    "id": 18,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Procesos y control",
+    "n_punto": 5,
+    "punto": "Indicadores de gestión (KPIs)",
+    "pregunta": "Los indicadores son conocidos por los responsables de área"
+  },
+  {
+    "id": 19,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Procesos y control",
+    "n_punto": 5,
+    "punto": "Indicadores de gestión (KPIs)",
+    "pregunta": "Existen metas definidas contra las cuales comparar"
+  },
+  {
+    "id": 20,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Procesos y control",
+    "n_punto": 5,
+    "punto": "Indicadores de gestión (KPIs)",
+    "pregunta": "Se toman decisiones basadas en datos, no solo en intuición"
+  },
+  {
+    "id": 21,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Procesos y control",
+    "n_punto": 6,
+    "punto": "Reuniones de coordinación y reporting",
+    "pregunta": "Hay reuniones periódicas de seguimiento operativo"
+  },
+  {
+    "id": 22,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Procesos y control",
+    "n_punto": 6,
+    "punto": "Reuniones de coordinación y reporting",
+    "pregunta": "Se generan reportes de gestión para el gerente"
+  },
+  {
+    "id": 23,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Procesos y control",
+    "n_punto": 6,
+    "punto": "Reuniones de coordinación y reporting",
+    "pregunta": "Existe agenda y registro de acuerdos en reuniones"
+  },
+  {
+    "id": 24,
+    "grupo": "Gestión Administrativa",
+    "criterio": "Procesos y control",
+    "n_punto": 6,
+    "punto": "Reuniones de coordinación y reporting",
+    "pregunta": "Flujo de información entre áreas es fluido y no depende de una sola persona"
+  },
+  {
+    "id": 25,
+    "grupo": "Operaciones",
+    "criterio": "Planificación",
+    "n_punto": 1,
+    "punto": "Sistema de asignación de tareas",
+    "pregunta": "La asignación de tareas está documentada o sistematizada"
+  },
+  {
+    "id": 26,
+    "grupo": "Operaciones",
+    "criterio": "Planificación",
+    "n_punto": 1,
+    "punto": "Sistema de asignación de tareas",
+    "pregunta": "Existe criterio objetivo para asignar operario y equipo"
+  },
+  {
+    "id": 27,
+    "grupo": "Operaciones",
+    "criterio": "Planificación",
+    "n_punto": 1,
+    "punto": "Sistema de asignación de tareas",
+    "pregunta": "Se registra cada tarea con datos especificos como: cliente, ruta, fecha y unidad"
+  },
+  {
+    "id": 28,
+    "grupo": "Operaciones",
+    "criterio": "Planificación",
+    "n_punto": 1,
+    "punto": "Sistema de asignación de tareas",
+    "pregunta": "No se hacen asignaciones solo de forma verbal o por costumbre"
+  },
+  {
+    "id": 29,
+    "grupo": "Operaciones",
+    "criterio": "Planificación",
+    "n_punto": 2,
+    "punto": "Control de tiempos de ciclo",
+    "pregunta": "Se registra hora de inicio y termino por tarea"
+  },
+  {
+    "id": 30,
+    "grupo": "Operaciones",
+    "criterio": "Planificación",
+    "n_punto": 2,
+    "punto": "Control de tiempos de ciclo",
+    "pregunta": "Se mide tiempo de actividades en cada operación"
+  },
+  {
+    "id": 31,
+    "grupo": "Operaciones",
+    "criterio": "Planificación",
+    "n_punto": 2,
+    "punto": "Control de tiempos de ciclo",
+    "pregunta": "Existe comparativo de tiempo real vs. tiempo estándar"
+  },
+  {
+    "id": 32,
+    "grupo": "Operaciones",
+    "criterio": "Planificación",
+    "n_punto": 2,
+    "punto": "Control de tiempos de ciclo",
+    "pregunta": "Se identifican y analizan causas de demoras frecuentes"
+  },
+  {
+    "id": 33,
+    "grupo": "Operaciones",
+    "criterio": "Planificación",
+    "n_punto": 3,
+    "punto": "Gestión de retrocesos",
+    "pregunta": "Se analiza la tasa de retorno en vacío por ruta"
+  },
+  {
+    "id": 34,
+    "grupo": "Operaciones",
+    "criterio": "Planificación",
+    "n_punto": 3,
+    "punto": "Gestión de retrocesos",
+    "pregunta": "Existe coordinación para los retrocesos"
+  },
+  {
+    "id": 35,
+    "grupo": "Operaciones",
+    "criterio": "Planificación",
+    "n_punto": 3,
+    "punto": "Gestión de retrocesos",
+    "pregunta": "Se calcula el impacto económico del retroceso"
+  },
+  {
+    "id": 36,
+    "grupo": "Operaciones",
+    "criterio": "Planificación",
+    "n_punto": 3,
+    "punto": "Gestión de retrocesos",
+    "pregunta": "Hay iniciativas por retroceso de km no productivos"
+  },
+  {
+    "id": 37,
+    "grupo": "Operaciones",
+    "criterio": "Productividad operativa",
+    "n_punto": 4,
+    "punto": "Tasa de utilización de recursos(equipos,HH)",
+    "pregunta": "Se mide número de transacciones por recurso/tiempo"
+  },
+  {
+    "id": 38,
+    "grupo": "Operaciones",
+    "criterio": "Productividad operativa",
+    "n_punto": 4,
+    "punto": "Tasa de utilización de recursos(equipos,HH)",
+    "pregunta": "Se conoce la capacidad máxima operativa"
+  },
+  {
+    "id": 39,
+    "grupo": "Operaciones",
+    "criterio": "Productividad operativa",
+    "n_punto": 4,
+    "punto": "Tasa de utilización de recursos(equipos,HH)",
+    "pregunta": "Hay registro de días activos vs. días inmovilizados por recurso"
+  },
+  {
+    "id": 40,
+    "grupo": "Operaciones",
+    "criterio": "Productividad operativa",
+    "n_punto": 4,
+    "punto": "Tasa de utilización de recursos(equipos,HH)",
+    "pregunta": "Se identifica la causa de baja utilización cuando ocurre"
+  },
+  {
+    "id": 41,
+    "grupo": "Operaciones",
+    "criterio": "Productividad operativa",
+    "n_punto": 5,
+    "punto": "Control de consumo de recursos energeticos(diesel/gas/electrica)",
+    "pregunta": "Se registra el consumo de energia por equipo"
+  },
+  {
+    "id": 42,
+    "grupo": "Operaciones",
+    "criterio": "Productividad operativa",
+    "n_punto": 5,
+    "punto": "Control de consumo de recursos energeticos(diesel/gas/electrica)",
+    "pregunta": "Se calcula rendimiento energetico"
+  },
+  {
+    "id": 43,
+    "grupo": "Operaciones",
+    "criterio": "Productividad operativa",
+    "n_punto": 5,
+    "punto": "Control de consumo de recursos energeticos(diesel/gas/electrica)",
+    "pregunta": "Existe comparativo de rendimiento por recursos"
+  },
+  {
+    "id": 44,
+    "grupo": "Operaciones",
+    "criterio": "Productividad operativa",
+    "n_punto": 5,
+    "punto": "Control de consumo de recursos energeticos(diesel/gas/electrica)",
+    "pregunta": "Hay control de consumo de energia"
+  },
+  {
+    "id": 45,
+    "grupo": "Operaciones",
+    "criterio": "Productividad operativa",
+    "n_punto": 6,
+    "punto": "Atención y seguimiento al cliente",
+    "pregunta": "Se registran reclamos y tiempos de respuesta"
+  },
+  {
+    "id": 46,
+    "grupo": "Operaciones",
+    "criterio": "Productividad operativa",
+    "n_punto": 6,
+    "punto": "Atención y seguimiento al cliente",
+    "pregunta": "Hay indicador de entregas a tiempo (OTD)"
+  },
+  {
+    "id": 47,
+    "grupo": "Operaciones",
+    "criterio": "Productividad operativa",
+    "n_punto": 6,
+    "punto": "Atención y seguimiento al cliente",
+    "pregunta": "Se hace reporte proactivo al cliente"
+  },
+  {
+    "id": 48,
+    "grupo": "Operaciones",
+    "criterio": "Productividad operativa",
+    "n_punto": 6,
+    "punto": "Atención y seguimiento al cliente",
+    "pregunta": "Se gestiona la satisfacción del cliente de forma periódica"
+  },
+  {
+    "id": 49,
+    "grupo": "Mantenimiento",
+    "criterio": "Plan y ejecución de mantenimiento",
+    "n_punto": 1,
+    "punto": "Plan de mantenimiento preventivo (PMP)",
+    "pregunta": "Existe PMP documentado por unidad con frecuencias definidas"
+  },
+  {
+    "id": 50,
+    "grupo": "Mantenimiento",
+    "criterio": "Plan y ejecución de mantenimiento",
+    "n_punto": 1,
+    "punto": "Plan de mantenimiento preventivo (PMP)",
+    "pregunta": "El PMP considera horas maquina y tiempo calendario"
+  },
+  {
+    "id": 51,
+    "grupo": "Mantenimiento",
+    "criterio": "Plan y ejecución de mantenimiento",
+    "n_punto": 1,
+    "punto": "Plan de mantenimiento preventivo (PMP)",
+    "pregunta": "Se programa el mantenimiento con anticipación sin afectar operación"
+  },
+  {
+    "id": 52,
+    "grupo": "Mantenimiento",
+    "criterio": "Plan y ejecución de mantenimiento",
+    "n_punto": 1,
+    "punto": "Plan de mantenimiento preventivo (PMP)",
+    "pregunta": "Cumplimiento del PMP es medido (% ejecutado vs. programado)"
+  },
+  {
+    "id": 53,
+    "grupo": "Mantenimiento",
+    "criterio": "Plan y ejecución de mantenimiento",
+    "n_punto": 2,
+    "punto": "Relación correctivo / preventivo",
+    "pregunta": "Se lleva registro del tipo de intervención por unidad"
+  },
+  {
+    "id": 54,
+    "grupo": "Mantenimiento",
+    "criterio": "Plan y ejecución de mantenimiento",
+    "n_punto": 2,
+    "punto": "Relación correctivo / preventivo",
+    "pregunta": "El mantenimiento correctivo representa menos del 25% del total"
+  },
+  {
+    "id": 55,
+    "grupo": "Mantenimiento",
+    "criterio": "Plan y ejecución de mantenimiento",
+    "n_punto": 2,
+    "punto": "Relación correctivo / preventivo",
+    "pregunta": "Se analizan las causas raíz de fallas repetitivas"
+  },
+  {
+    "id": 56,
+    "grupo": "Mantenimiento",
+    "criterio": "Plan y ejecución de mantenimiento",
+    "n_punto": 2,
+    "punto": "Relación correctivo / preventivo",
+    "pregunta": "Hay procedimientos para intervenciones de emergencia"
+  },
+  {
+    "id": 57,
+    "grupo": "Mantenimiento",
+    "criterio": "Plan y ejecución de mantenimiento",
+    "n_punto": 3,
+    "punto": "Disponibilidad",
+    "pregunta": "Se calcula disponibilidad real de los equipos"
+  },
+  {
+    "id": 58,
+    "grupo": "Mantenimiento",
+    "criterio": "Plan y ejecución de mantenimiento",
+    "n_punto": 3,
+    "punto": "Disponibilidad",
+    "pregunta": "La disponibilidad promedio supera el 88-90%"
+  },
+  {
+    "id": 59,
+    "grupo": "Mantenimiento",
+    "criterio": "Plan y ejecución de mantenimiento",
+    "n_punto": 3,
+    "punto": "Disponibilidad",
+    "pregunta": "Se registran tiempo y causa de cada inmovilización"
+  },
+  {
+    "id": 60,
+    "grupo": "Mantenimiento",
+    "criterio": "Plan y ejecución de mantenimiento",
+    "n_punto": 3,
+    "punto": "Disponibilidad",
+    "pregunta": "Existe objetivo de disponibilidad y se hace seguimiento"
+  },
+  {
+    "id": 61,
+    "grupo": "Mantenimiento",
+    "criterio": "Recursos y costos de mantenimiento",
+    "n_punto": 4,
+    "punto": "Historial técnico por equipo",
+    "pregunta": "Existe ficha técnica o historial por número de equipo"
+  },
+  {
+    "id": 62,
+    "grupo": "Mantenimiento",
+    "criterio": "Recursos y costos de mantenimiento",
+    "n_punto": 4,
+    "punto": "Historial técnico por equipo",
+    "pregunta": "Se registran intervenciones, repuestos y costos por equipo"
+  },
+  {
+    "id": 63,
+    "grupo": "Mantenimiento",
+    "criterio": "Recursos y costos de mantenimiento",
+    "n_punto": 4,
+    "punto": "Historial técnico por equipo",
+    "pregunta": "El historial permite calcular costo de mantenimiento por HM-km"
+  },
+  {
+    "id": 64,
+    "grupo": "Mantenimiento",
+    "criterio": "Recursos y costos de mantenimiento",
+    "n_punto": 4,
+    "punto": "Historial técnico por equipo",
+    "pregunta": "Se usa el historial para planificar reemplazos de componentes"
+  },
+  {
+    "id": 65,
+    "grupo": "Mantenimiento",
+    "criterio": "Recursos y costos de mantenimiento",
+    "n_punto": 5,
+    "punto": "Gestión de repuestos e inventario",
+    "pregunta": "Existe inventario de repuestos críticos con stock mínimo"
+  },
+  {
+    "id": 66,
+    "grupo": "Mantenimiento",
+    "criterio": "Recursos y costos de mantenimiento",
+    "n_punto": 5,
+    "punto": "Gestión de repuestos e inventario",
+    "pregunta": "Se controlan entradas y salidas de almacén de repuestos"
+  },
+  {
+    "id": 67,
+    "grupo": "Mantenimiento",
+    "criterio": "Recursos y costos de mantenimiento",
+    "n_punto": 5,
+    "punto": "Gestión de repuestos e inventario",
+    "pregunta": "Hay proveedores homologados con precios negociados"
+  },
+  {
+    "id": 68,
+    "grupo": "Mantenimiento",
+    "criterio": "Recursos y costos de mantenimiento",
+    "n_punto": 5,
+    "punto": "Gestión de repuestos e inventario",
+    "pregunta": "No hay paradas por falta de repuesto de rotación común"
+  },
+  {
+    "id": 69,
+    "grupo": "Mantenimiento",
+    "criterio": "Recursos y costos de mantenimiento",
+    "n_punto": 6,
+    "punto": "Competencia del personal técnico",
+    "pregunta": "El personal de mantenimiento tiene certificaciones técnicas vigentes"
+  },
+  {
+    "id": 70,
+    "grupo": "Mantenimiento",
+    "criterio": "Recursos y costos de mantenimiento",
+    "n_punto": 6,
+    "punto": "Competencia del personal técnico",
+    "pregunta": "Los ingenieros asignados al mantenimiento ejercen funciones de supervisión y ..."
+  },
+  {
+    "id": 71,
+    "grupo": "Mantenimiento",
+    "criterio": "Recursos y costos de mantenimiento",
+    "n_punto": 6,
+    "punto": "Competencia del personal técnico",
+    "pregunta": "Se realizan capacitaciones técnicas periódicas"
+  },
+  {
+    "id": 72,
+    "grupo": "Mantenimiento",
+    "criterio": "Recursos y costos de mantenimiento",
+    "n_punto": 6,
+    "punto": "Competencia del personal técnico",
+    "pregunta": "Hay evaluación de desempeño para el personal de mantenimiento"
+  },
+  {
+    "id": 73,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Cumplimiento regulatorio de la normativa",
+    "n_punto": 1,
+    "punto": "Habilitación y licencias vigentes",
+    "pregunta": "La empresa tiene habilitación vigente como transportista de carga"
+  },
+  {
+    "id": 74,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Cumplimiento regulatorio de la normativa",
+    "n_punto": 1,
+    "punto": "Habilitación y licencias vigentes",
+    "pregunta": "Todos los operarios tienen las certificaciones necesarias"
+  },
+  {
+    "id": 75,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Cumplimiento regulatorio de la normativa",
+    "n_punto": 1,
+    "punto": "Habilitación y licencias vigentes",
+    "pregunta": "Los equipos tienen sus certificaciones vijentes"
+  },
+  {
+    "id": 76,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Cumplimiento regulatorio de la normativa",
+    "n_punto": 1,
+    "punto": "Habilitación y licencias vigentes",
+    "pregunta": "No hay equipos operando con documentación vencida"
+  },
+  {
+    "id": 77,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Cumplimiento regulatorio de la normativa",
+    "n_punto": 2,
+    "punto": "Revisión técnica y SOAT",
+    "pregunta": "El 100% de unidades tiene SOAT vigente"
+  },
+  {
+    "id": 78,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Cumplimiento regulatorio de la normativa",
+    "n_punto": 2,
+    "punto": "Revisión técnica y SOAT",
+    "pregunta": "El 100% tiene revisión técnica vehicular aprobada"
+  },
+  {
+    "id": 79,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Cumplimiento regulatorio de la normativa",
+    "n_punto": 2,
+    "punto": "Revisión técnica y SOAT",
+    "pregunta": "Existe control de vencimiento de documentos por unidad"
+  },
+  {
+    "id": 80,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Cumplimiento regulatorio de la normativa",
+    "n_punto": 2,
+    "punto": "Revisión técnica y SOAT",
+    "pregunta": "Hay alerta anticipada (30 días) para renovaciones"
+  },
+  {
+    "id": 81,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Cumplimiento regulatorio de la normativa",
+    "n_punto": 3,
+    "punto": "Seguros de equipos, infraestrucutra y mercancia",
+    "pregunta": "Póliza de seguro cubre valor real de activos"
+  },
+  {
+    "id": 82,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Cumplimiento regulatorio de la normativa",
+    "n_punto": 3,
+    "punto": "Seguros de equipos, infraestrucutra y mercancia",
+    "pregunta": "Existe seguro de responsabilidad civil por daño a terceros"
+  },
+  {
+    "id": 83,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Cumplimiento regulatorio de la normativa",
+    "n_punto": 3,
+    "punto": "Seguros de equipos, infraestrucutra y mercancia",
+    "pregunta": "Seguros de mercancia están vigentes según contrato con clientes"
+  },
+  {
+    "id": 84,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Cumplimiento regulatorio de la normativa",
+    "n_punto": 3,
+    "punto": "Seguros de equipos, infraestrucutra y mercancia",
+    "pregunta": "El personal conoce cómo activar el seguro ante un siniestro"
+  },
+  {
+    "id": 85,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Seguridad operacional",
+    "n_punto": 4,
+    "punto": "Programa SSOMA",
+    "pregunta": "Existe programa SSOMA documentado y activo"
+  },
+  {
+    "id": 86,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Seguridad operacional",
+    "n_punto": 4,
+    "punto": "Programa SSOMA",
+    "pregunta": "Se registran y analizan accidentes e incidentes"
+  },
+  {
+    "id": 87,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Seguridad operacional",
+    "n_punto": 4,
+    "punto": "Programa SSOMA",
+    "pregunta": "Hay indicadores de siniestralidad: frecuencia y severidad"
+  },
+  {
+    "id": 88,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Seguridad operacional",
+    "n_punto": 4,
+    "punto": "Programa SSOMA",
+    "pregunta": "Se realizan simulacros e inspecciones de seguridad periódicas"
+  },
+  {
+    "id": 89,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Seguridad operacional",
+    "n_punto": 5,
+    "punto": "Control de fatiga",
+    "pregunta": "Se controlan las horas de trabajo según Reglamento Nacional"
+  },
+  {
+    "id": 90,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Seguridad operacional",
+    "n_punto": 5,
+    "punto": "Control de fatiga",
+    "pregunta": "Existen hojas de trabajo firmadas"
+  },
+  {
+    "id": 91,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Seguridad operacional",
+    "n_punto": 5,
+    "punto": "Control de fatiga",
+    "pregunta": "Se realizan exámenes de alcoholemia y toxicología"
+  },
+  {
+    "id": 92,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Seguridad operacional",
+    "n_punto": 5,
+    "punto": "Control de fatiga",
+    "pregunta": "Hay política de descanso obligatorio entre jornadas"
+  },
+  {
+    "id": 93,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Seguridad operacional",
+    "n_punto": 6,
+    "punto": "Capacitación en seguridad",
+    "pregunta": "Se realiza curso de manejo defensivo por seguridad"
+  },
+  {
+    "id": 94,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Seguridad operacional",
+    "n_punto": 6,
+    "punto": "Capacitación en seguridad",
+    "pregunta": "Trabajadores con insidentes reciben re-entrenamiento"
+  },
+  {
+    "id": 95,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Seguridad operacional",
+    "n_punto": 6,
+    "punto": "Capacitación en seguridad",
+    "pregunta": "Existe programa de sensibilización en fatiga y distracción"
+  },
+  {
+    "id": 96,
+    "grupo": "Seguridad y cumplimiento",
+    "criterio": "Seguridad operacional",
+    "n_punto": 6,
+    "punto": "Capacitación en seguridad",
+    "pregunta": "Se analizan insidentes con el equipo para aprender lecciones"
+  },
+  {
+    "id": 97,
+    "grupo": "Talento humano",
+    "criterio": "Estructura y perfiles",
+    "n_punto": 1,
+    "punto": "Perfiles de cargo documentados",
+    "pregunta": "Cada posición tiene perfil escrito con requisitos y funciones"
+  },
+  {
+    "id": 98,
+    "grupo": "Talento humano",
+    "criterio": "Estructura y perfiles",
+    "n_punto": 1,
+    "punto": "Perfiles de cargo documentados",
+    "pregunta": "Los perfiles fueron actualizados en el último año"
+  },
+  {
+    "id": 99,
+    "grupo": "Talento humano",
+    "criterio": "Estructura y perfiles",
+    "n_punto": 1,
+    "punto": "Perfiles de cargo documentados",
+    "pregunta": "El perfil real del ocupante coincide con el perfil del cargo"
+  },
+  {
+    "id": 100,
+    "grupo": "Talento humano",
+    "criterio": "Estructura y perfiles",
+    "n_punto": 1,
+    "punto": "Perfiles de cargo documentados",
+    "pregunta": "El personal está en puestos acordes a su formación"
+  },
+  {
+    "id": 101,
+    "grupo": "Talento humano",
+    "criterio": "Estructura y perfiles",
+    "n_punto": 2,
+    "punto": "Proceso de selección e inducción",
+    "pregunta": "Existe proceso de selección con criterios definidos para cada cargo"
+  },
+  {
+    "id": 102,
+    "grupo": "Talento humano",
+    "criterio": "Estructura y perfiles",
+    "n_punto": 2,
+    "punto": "Proceso de selección e inducción",
+    "pregunta": "Se aplica inducción estructurada a todo personal nuevo"
+  },
+  {
+    "id": 103,
+    "grupo": "Talento humano",
+    "criterio": "Estructura y perfiles",
+    "n_punto": 2,
+    "punto": "Proceso de selección e inducción",
+    "pregunta": "Se verifica antecedentes y referencias antes de contratar"
+  },
+  {
+    "id": 104,
+    "grupo": "Talento humano",
+    "criterio": "Estructura y perfiles",
+    "n_punto": 2,
+    "punto": "Proceso de selección e inducción",
+    "pregunta": "Se realiza evaluación práctica antes de asignación de tareas"
+  },
+  {
+    "id": 105,
+    "grupo": "Talento humano",
+    "criterio": "Estructura y perfiles",
+    "n_punto": 3,
+    "punto": "Evaluación de desempeño",
+    "pregunta": "Se realiza evaluación de desempeño con criterios objetivos"
+  },
+  {
+    "id": 106,
+    "grupo": "Talento humano",
+    "criterio": "Estructura y perfiles",
+    "n_punto": 3,
+    "punto": "Evaluación de desempeño",
+    "pregunta": "La evaluación es al menos semestral"
+  },
+  {
+    "id": 107,
+    "grupo": "Talento humano",
+    "criterio": "Estructura y perfiles",
+    "n_punto": 3,
+    "punto": "Evaluación de desempeño",
+    "pregunta": "Los resultados se comunican al colaborador"
+  },
+  {
+    "id": 108,
+    "grupo": "Talento humano",
+    "criterio": "Estructura y perfiles",
+    "n_punto": 3,
+    "punto": "Evaluación de desempeño",
+    "pregunta": "Las evaluaciones impactan en decisiones de compensación y ascenso"
+  },
+  {
+    "id": 109,
+    "grupo": "Talento humano",
+    "criterio": "Clima, compensación y retención",
+    "n_punto": 4,
+    "punto": "Estructura de remuneración y bonos",
+    "pregunta": "Los bonos están vinculados a indicadores de productividad medibles"
+  },
+  {
+    "id": 110,
+    "grupo": "Talento humano",
+    "criterio": "Clima, compensación y retención",
+    "n_punto": 4,
+    "punto": "Estructura de remuneración y bonos",
+    "pregunta": "No hay bonos discrecionales sin sustento en resultados"
+  },
+  {
+    "id": 111,
+    "grupo": "Talento humano",
+    "criterio": "Clima, compensación y retención",
+    "n_punto": 4,
+    "punto": "Estructura de remuneración y bonos",
+    "pregunta": "La escala salarial es coherente con el mercado y los roles"
+  },
+  {
+    "id": 112,
+    "grupo": "Talento humano",
+    "criterio": "Clima, compensación y retención",
+    "n_punto": 4,
+    "punto": "Estructura de remuneración y bonos",
+    "pregunta": "Se ha revisado la estructura de compensación en el último año"
+  },
+  {
+    "id": 113,
+    "grupo": "Talento humano",
+    "criterio": "Clima, compensación y retención",
+    "n_punto": 5,
+    "punto": "Clima organizacional",
+    "pregunta": "Se ha realizado medición de clima laboral en los últimos 2 años"
+  },
+  {
+    "id": 114,
+    "grupo": "Talento humano",
+    "criterio": "Clima, compensación y retención",
+    "n_punto": 5,
+    "punto": "Clima organizacional",
+    "pregunta": "Existe comunicación abierta entre liderazgo y operarios"
+  },
+  {
+    "id": 115,
+    "grupo": "Talento humano",
+    "criterio": "Clima, compensación y retención",
+    "n_punto": 5,
+    "punto": "Clima organizacional",
+    "pregunta": "No hay grupos de resistencia que bloqueen la mejora -sindicatos"
+  },
+  {
+    "id": 116,
+    "grupo": "Talento humano",
+    "criterio": "Clima, compensación y retención",
+    "n_punto": 5,
+    "punto": "Clima organizacional",
+    "pregunta": "Personal antiguo actúa como multiplicador, no como cuello de botella"
+  },
+  {
+    "id": 117,
+    "grupo": "Talento humano",
+    "criterio": "Clima, compensación y retención",
+    "n_punto": 6,
+    "punto": "Rotación y retención",
+    "pregunta": "Se registra y analiza la tasa de rotación mensual"
+  },
+  {
+    "id": 118,
+    "grupo": "Talento humano",
+    "criterio": "Clima, compensación y retención",
+    "n_punto": 6,
+    "punto": "Rotación y retención",
+    "pregunta": "Se realizan entrevistas de salida para conocer motivos"
+  },
+  {
+    "id": 119,
+    "grupo": "Talento humano",
+    "criterio": "Clima, compensación y retención",
+    "n_punto": 6,
+    "punto": "Rotación y retención",
+    "pregunta": "Tasa de rotación de trabajadoes es menor al 5% mensual"
+  },
+  {
+    "id": 120,
+    "grupo": "Talento humano",
+    "criterio": "Clima, compensación y retención",
+    "n_punto": 6,
+    "punto": "Rotación y retención",
+    "pregunta": "Hay plan de desarrollo o línea de carrera para puestos clave"
+  },
+  {
+    "id": 121,
+    "grupo": "Gestion financiera",
+    "criterio": "Costos y rentabilidad",
+    "n_punto": 1,
+    "punto": "Estructura de costos operativos",
+    "pregunta": "Se conoce el costo total desglosado por operacion (combustible, HH, HM)"
+  },
+  {
+    "id": 122,
+    "grupo": "Gestion financiera",
+    "criterio": "Costos y rentabilidad",
+    "n_punto": 1,
+    "punto": "Estructura de costos operativos",
+    "pregunta": "Se diferencia claramente costos fijos de costos variables"
+  },
+  {
+    "id": 123,
+    "grupo": "Gestion financiera",
+    "criterio": "Costos y rentabilidad",
+    "n_punto": 1,
+    "punto": "Estructura de costos operativos",
+    "pregunta": "El costo (combustible/HH/HM) está calculado y actualizado"
+  },
+  {
+    "id": 124,
+    "grupo": "Gestion financiera",
+    "criterio": "Costos y rentabilidad",
+    "n_punto": 1,
+    "punto": "Estructura de costos operativos",
+    "pregunta": "El costo fljo total es coherente con el nivel de operación real"
+  },
+  {
+    "id": 125,
+    "grupo": "Gestion financiera",
+    "criterio": "Costos y rentabilidad",
+    "n_punto": 2,
+    "punto": "Rentabilidad por cliente",
+    "pregunta": "Se calcula el margen por cliente de forma periódica"
+  },
+  {
+    "id": 126,
+    "grupo": "Gestion financiera",
+    "criterio": "Costos y rentabilidad",
+    "n_punto": 2,
+    "punto": "Rentabilidad por cliente",
+    "pregunta": "Se han identificado rutas o clientes no rentables"
+  },
+  {
+    "id": 127,
+    "grupo": "Gestion financiera",
+    "criterio": "Costos y rentabilidad",
+    "n_punto": 2,
+    "punto": "Rentabilidad por cliente",
+    "pregunta": "Los tarifarios están actualizados con los costos reales"
+  },
+  {
+    "id": 128,
+    "grupo": "Gestion financiera",
+    "criterio": "Costos y rentabilidad",
+    "n_punto": 2,
+    "punto": "Rentabilidad por cliente",
+    "pregunta": "Existe análisis de punto de equilibrio"
+  },
+  {
+    "id": 129,
+    "grupo": "Gestion financiera",
+    "criterio": "Costos y rentabilidad",
+    "n_punto": 3,
+    "punto": "Estado de resultados y contabilidad",
+    "pregunta": "Se genera estado de resultados mensual"
+  },
+  {
+    "id": 130,
+    "grupo": "Gestion financiera",
+    "criterio": "Costos y rentabilidad",
+    "n_punto": 3,
+    "punto": "Estado de resultados y contabilidad",
+    "pregunta": "La contabilidad está al día y refleja la realidad del negocio"
+  },
+  {
+    "id": 131,
+    "grupo": "Gestion financiera",
+    "criterio": "Costos y rentabilidad",
+    "n_punto": 3,
+    "punto": "Estado de resultados y contabilidad",
+    "pregunta": "Se tiene contador o asesor contable activo"
+  },
+  {
+    "id": 132,
+    "grupo": "Gestion financiera",
+    "criterio": "Costos y rentabilidad",
+    "n_punto": 3,
+    "punto": "Estado de resultados y contabilidad",
+    "pregunta": "Hay separación entre finanzas de la empresa y del propietarios"
+  },
+  {
+    "id": 133,
+    "grupo": "Gestion financiera",
+    "criterio": "Deudas, líquides y planificación",
+    "n_punto": 4,
+    "punto": "Gestión de deuda financiera",
+    "pregunta": "Se conoce el saldo total de deuda y el servicio mensual"
+  },
+  {
+    "id": 134,
+    "grupo": "Gestion financiera",
+    "criterio": "Deudas, líquides y planificación",
+    "n_punto": 4,
+    "punto": "Gestión de deuda financiera",
+    "pregunta": "La deuda no supera el 40% de los ingresos en cuota mensual"
+  },
+  {
+    "id": 135,
+    "grupo": "Gestion financiera",
+    "criterio": "Deudas, líquides y planificación",
+    "n_punto": 4,
+    "punto": "Gestión de deuda financiera",
+    "pregunta": "Existe cronograma de vencimientos de créditos"
+  },
+  {
+    "id": 136,
+    "grupo": "Gestion financiera",
+    "criterio": "Deudas, líquides y planificación",
+    "n_punto": 4,
+    "punto": "Gestión de deuda financiera",
+    "pregunta": "Se ha evaluado la posibilidad de refinanciamiento o consolidación"
+  },
+  {
+    "id": 137,
+    "grupo": "Gestion financiera",
+    "criterio": "Deudas, líquides y planificación",
+    "n_punto": 5,
+    "punto": "Flujo de caja y líquidez",
+    "pregunta": "Existe proyección de flujo de caja a 3 meses como mínimo"
+  },
+  {
+    "id": 138,
+    "grupo": "Gestion financiera",
+    "criterio": "Deudas, líquides y planificación",
+    "n_punto": 5,
+    "punto": "Flujo de caja y líquidez",
+    "pregunta": "Se monitorea la posición de caja semanalmente"
+  },
+  {
+    "id": 139,
+    "grupo": "Gestion financiera",
+    "criterio": "Deudas, líquides y planificación",
+    "n_punto": 5,
+    "punto": "Flujo de caja y líquidez",
+    "pregunta": "Las cuentas por cobrar tienen plazo definido y se cobran a tiempo"
+  },
+  {
+    "id": 140,
+    "grupo": "Gestion financiera",
+    "criterio": "Deudas, líquides y planificación",
+    "n_punto": 5,
+    "punto": "Flujo de caja y líquidez",
+    "pregunta": "No hay cheques protestados ni moras frecuentes con proveedores"
+  },
+  {
+    "id": 141,
+    "grupo": "Gestion financiera",
+    "criterio": "Deudas, líquides y planificación",
+    "n_punto": 6,
+    "punto": "Planificación y presupuesto",
+    "pregunta": "Existe presupuesto anual de ingresos y gastos"
+  },
+  {
+    "id": 142,
+    "grupo": "Gestion financiera",
+    "criterio": "Deudas, líquides y planificación",
+    "n_punto": 6,
+    "punto": "Planificación y presupuesto",
+    "pregunta": "Se compara lo real vs. presupuestado mensualmente"
+  },
+  {
+    "id": 143,
+    "grupo": "Gestion financiera",
+    "criterio": "Deudas, líquides y planificación",
+    "n_punto": 6,
+    "punto": "Planificación y presupuesto",
+    "pregunta": "Hay proyección de reemplazo de activos"
+  },
+  {
+    "id": 144,
+    "grupo": "Gestion financiera",
+    "criterio": "Deudas, líquides y planificación",
+    "n_punto": 6,
+    "punto": "Planificación y presupuesto",
+    "pregunta": "Se evalúan nuevas inversiones con criterios financieros objetivos"
+  },
+  {
+    "id": 145,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Gestión de la operacion",
+    "n_punto": 1,
+    "punto": "Sistema de gestión",
+    "pregunta": "Se usa TMS, ERP o sistema digital para gestionar la operación"
+  },
+  {
+    "id": 146,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Gestión de la operacion",
+    "n_punto": 1,
+    "punto": "Sistema de gestión",
+    "pregunta": "No se depende de Excel o cuadernos para el control operativo"
+  },
+  {
+    "id": 147,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Gestión de la operacion",
+    "n_punto": 1,
+    "punto": "Sistema de gestión",
+    "pregunta": "El sistema permite consultar operaciones y recursos en tiempo real"
+  },
+  {
+    "id": 148,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Gestión de la operacion",
+    "n_punto": 1,
+    "punto": "Sistema de gestión",
+    "pregunta": "Los datos están centralizados y no en el celular de una persona"
+  },
+  {
+    "id": 149,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Gestión de la operacion",
+    "n_punto": 2,
+    "punto": "Trazabilidad operativa",
+    "pregunta": "El 100% de unidades cuenta con GPS activo y funcionando"
+  },
+  {
+    "id": 150,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Gestión de la operacion",
+    "n_punto": 2,
+    "punto": "Trazabilidad operativa",
+    "pregunta": "La plataforma GPS permite revisar historial de recorrido"
+  },
+  {
+    "id": 151,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Gestión de la operacion",
+    "n_punto": 2,
+    "punto": "Trazabilidad operativa",
+    "pregunta": "Se usan alertas de velocidad, paradas no autorizadas y desvíos"
+  },
+  {
+    "id": 152,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Gestión de la operacion",
+    "n_punto": 2,
+    "punto": "Trazabilidad operativa",
+    "pregunta": "El GPS reporta consumo de combustible o integra telemetría"
+  },
+  {
+    "id": 153,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Gestión de la operacion",
+    "n_punto": 3,
+    "punto": "Digitalización de documentos operativos",
+    "pregunta": "Las documentos se emiten de forma electrónica"
+  },
+  {
+    "id": 154,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Gestión de la operacion",
+    "n_punto": 3,
+    "punto": "Digitalización de documentos operativos",
+    "pregunta": "Las órdenes de servicio y despacho son digitales"
+  },
+  {
+    "id": 155,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Gestión de la operacion",
+    "n_punto": 3,
+    "punto": "Digitalización de documentos operativos",
+    "pregunta": "Se usa facturación electrónica integrada a la operación"
+  },
+  {
+    "id": 156,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Gestión de la operacion",
+    "n_punto": 3,
+    "punto": "Digitalización de documentos operativos",
+    "pregunta": "Los documentos operativos se almacenan digitalmente con acceso controlado"
+  },
+  {
+    "id": 157,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Datos e infraestructura",
+    "n_punto": 4,
+    "punto": "Centralización y calidad de datos",
+    "pregunta": "Los datos operativos (viajes, costos, tiempos) están en un solo sistema"
+  },
+  {
+    "id": 158,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Datos e infraestructura",
+    "n_punto": 4,
+    "punto": "Centralización y calidad de datos",
+    "pregunta": "Se pueden generar reportes sin depender de una persona"
+  },
+  {
+    "id": 159,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Datos e infraestructura",
+    "n_punto": 4,
+    "punto": "Centralización y calidad de datos",
+    "pregunta": "La información es confiable y está actualizada"
+  },
+  {
+    "id": 160,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Datos e infraestructura",
+    "n_punto": 4,
+    "punto": "Centralización y calidad de datos",
+    "pregunta": "No hay datos críticos solo en la memoria de personas clave"
+  },
+  {
+    "id": 161,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Datos e infraestructura",
+    "n_punto": 5,
+    "punto": "Seguridad de la información",
+    "pregunta": "Existen respaldos (backups) periódicos de la información crítica"
+  },
+  {
+    "id": 162,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Datos e infraestructura",
+    "n_punto": 5,
+    "punto": "Seguridad de la información",
+    "pregunta": "Hay control de acceso por usuario y perfll al sistema"
+  },
+  {
+    "id": 163,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Datos e infraestructura",
+    "n_punto": 5,
+    "punto": "Seguridad de la información",
+    "pregunta": "Se tiene contrato de soporte con el proveedor del sistema"
+  },
+  {
+    "id": 164,
+    "grupo": "Sistemas y tecnología",
+    "criterio": "Datos e infraestructura",
+    "n_punto": 5,
+    "punto": "Seguridad de la información",
+    "pregunta": "Existe política mínima de seguridad de datos e información"
+  },
+  {
+    "id": 165,
+    "grupo": "Legal y contratos",
+    "criterio": "Contratos y obligaciones",
+    "n_punto": 1,
+    "punto": "Contratos con clientes",
+    "pregunta": "Los contratos con los principales clientes están formalizados por escrito"
+  },
+  {
+    "id": 166,
+    "grupo": "Legal y contratos",
+    "criterio": "Contratos y obligaciones",
+    "n_punto": 1,
+    "punto": "Contratos con clientes",
+    "pregunta": "Los contratos incluyen tarifas, penalidades y condiciones de servicio"
+  },
+  {
+    "id": 167,
+    "grupo": "Legal y contratos",
+    "criterio": "Contratos y obligaciones",
+    "n_punto": 1,
+    "punto": "Contratos con clientes",
+    "pregunta": "Existe proceso de renovación y actualización de contratos"
+  },
+  {
+    "id": 168,
+    "grupo": "Legal y contratos",
+    "criterio": "Contratos y obligaciones",
+    "n_punto": 1,
+    "punto": "Contratos con clientes",
+    "pregunta": "No hay acuerdos verbales sin respaldo documental con clientes clave"
+  },
+  {
+    "id": 169,
+    "grupo": "Legal y contratos",
+    "criterio": "Contratos y obligaciones",
+    "n_punto": 2,
+    "punto": "Contratos con proveedores",
+    "pregunta": "Hay contratos vigentes con proveedores"
+  },
+  {
+    "id": 170,
+    "grupo": "Legal y contratos",
+    "criterio": "Contratos y obligaciones",
+    "n_punto": 2,
+    "punto": "Contratos con proveedores",
+    "pregunta": "Los contratos definen precios, plazos y condiciones"
+  },
+  {
+    "id": 171,
+    "grupo": "Legal y contratos",
+    "criterio": "Contratos y obligaciones",
+    "n_punto": 2,
+    "punto": "Contratos con proveedores",
+    "pregunta": "Se evalúa y renueva periódicamente la base de proveedores"
+  },
+  {
+    "id": 172,
+    "grupo": "Legal y contratos",
+    "criterio": "Contratos y obligaciones",
+    "n_punto": 2,
+    "punto": "Contratos con proveedores",
+    "pregunta": "No hay dependencia crítica de un solo proveedor sin contrato"
+  },
+  {
+    "id": 173,
+    "grupo": "Legal y contratos",
+    "criterio": "Contratos y obligaciones",
+    "n_punto": 3,
+    "punto": "Situación tributaria y laboral",
+    "pregunta": "La empresa está al día con sus obligaciones tributarias (IGV, renta, PLAME)"
+  },
+  {
+    "id": 174,
+    "grupo": "Legal y contratos",
+    "criterio": "Contratos y obligaciones",
+    "n_punto": 3,
+    "punto": "Situación tributaria y laboral",
+    "pregunta": "No hay deudas coactivas ni valores de cobranza con SUNAT"
+  },
+  {
+    "id": 175,
+    "grupo": "Legal y contratos",
+    "criterio": "Contratos y obligaciones",
+    "n_punto": 3,
+    "punto": "Situación tributaria y laboral",
+    "pregunta": "Los contratos laborales reflejan la realidad de las funciones"
+  },
+  {
+    "id": 176,
+    "grupo": "Legal y contratos",
+    "criterio": "Contratos y obligaciones",
+    "n_punto": 3,
+    "punto": "Situación tributaria y laboral",
+    "pregunta": "Todos los trabajadores tienen sus beneficios sociales al día (CTS, vacaciones..."
+  },
+  {
+    "id": 177,
+    "grupo": "Legal y contratos",
+    "criterio": "Activos y contingencias",
+    "n_punto": 4,
+    "punto": "Registro y titularidad de activos",
+    "pregunta": "Los equipos están registrados a nombre de la empresa"
+  },
+  {
+    "id": 178,
+    "grupo": "Legal y contratos",
+    "criterio": "Activos y contingencias",
+    "n_punto": 4,
+    "punto": "Registro y titularidad de activos",
+    "pregunta": "Los activos no tienen gravámenes no declarados"
+  },
+  {
+    "id": 179,
+    "grupo": "Legal y contratos",
+    "criterio": "Activos y contingencias",
+    "n_punto": 4,
+    "punto": "Registro y titularidad de activos",
+    "pregunta": "La depreciación contable está registrada correctamente"
+  },
+  {
+    "id": 180,
+    "grupo": "Legal y contratos",
+    "criterio": "Activos y contingencias",
+    "n_punto": 4,
+    "punto": "Registro y titularidad de activos",
+    "pregunta": "Existe inventario actualizado de todos los activos"
+  },
+  {
+    "id": 181,
+    "grupo": "Legal y contratos",
+    "criterio": "Activos y contingencias",
+    "n_punto": 5,
+    "punto": "Gestión de contingencias legales",
+    "pregunta": "No hay litigios laborales, tributarios o civiles activos importantes"
+  },
+  {
+    "id": 182,
+    "grupo": "Legal y contratos",
+    "criterio": "Activos y contingencias",
+    "n_punto": 5,
+    "punto": "Gestión de contingencias legales",
+    "pregunta": "Se tiene asesoría legal mínima activa"
+  },
+  {
+    "id": 183,
+    "grupo": "Legal y contratos",
+    "criterio": "Activos y contingencias",
+    "n_punto": 5,
+    "punto": "Gestión de contingencias legales",
+    "pregunta": "Existe protocolo para atención de accidentes con consecuencias legales"
+  },
+  {
+    "id": 184,
+    "grupo": "Legal y contratos",
+    "criterio": "Activos y contingencias",
+    "n_punto": 5,
+    "punto": "Gestión de contingencias legales",
+    "pregunta": "El personal clave conoce las implicancias legales de su operación"
+  }
+]
